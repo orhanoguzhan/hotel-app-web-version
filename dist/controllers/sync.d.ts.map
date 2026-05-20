@@ -1,0 +1,1 @@
+{"version":3,"file":"sync.d.ts","sourceRoot":"","sources":["../../src/controllers/sync.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,OAAO,EAAE,QAAQ,EAAE,MAAM,SAAS,CAAC;AAI5C,eAAO,MAAM,cAAc;yBACE,OAAO,OAAO,QAAQ;wBASvB,OAAO,OAAO,QAAQ;mBAW3B,OAAO,OAAO,QAAQ;mBAUtB,OAAO,OAAO,QAAQ;uBASlB,OAAO,OAAO,QAAQ;wBAUrB,OAAO,OAAO,QAAQ;mBAK3B,OAAO,OAAO,QAAQ;CAS5C,CAAC"}

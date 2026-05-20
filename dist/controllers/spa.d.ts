@@ -1,0 +1,20 @@
+import { Request, Response } from 'express';
+export declare const getPackages: (req: Request, res: Response) => Promise<void>;
+export declare const getTherapists: (req: Request, res: Response) => Promise<void>;
+export declare const createReservation: (req: Request, res: Response) => Promise<Response<any, Record<string, any>> | undefined>;
+export declare const getUserReservations: (req: Request, res: Response) => Promise<void>;
+export declare const cancelReservation: (req: Request, res: Response) => Promise<Response<any, Record<string, any>> | undefined>;
+export declare const getAvailability: (req: Request, res: Response) => Promise<Response<any, Record<string, any>> | undefined>;
+export declare const getSettings: (_req: Request, res: Response) => Promise<void>;
+export declare const updateSettings: (req: Request, res: Response) => Promise<void>;
+export declare const createPackage: (req: Request, res: Response) => Promise<Response<any, Record<string, any>> | undefined>;
+export declare const updatePackage: (req: Request, res: Response) => Promise<Response<any, Record<string, any>> | undefined>;
+export declare const deletePackage: (req: Request, res: Response) => Promise<Response<any, Record<string, any>> | undefined>;
+export declare const createTherapist: (req: Request, res: Response) => Promise<Response<any, Record<string, any>> | undefined>;
+export declare const updateTherapist: (req: Request, res: Response) => Promise<Response<any, Record<string, any>> | undefined>;
+export declare const deleteTherapist: (req: Request, res: Response) => Promise<Response<any, Record<string, any>> | undefined>;
+export declare const getAllReservations: (req: Request, res: Response) => Promise<void>;
+export declare const updateReservationStatus: (req: Request, res: Response) => Promise<Response<any, Record<string, any>> | undefined>;
+export declare const deleteReservation: (req: Request, res: Response) => Promise<Response<any, Record<string, any>> | undefined>;
+export declare const getSpaAccounting: (req: Request, res: Response) => Promise<void>;
+//# sourceMappingURL=spa.d.ts.map

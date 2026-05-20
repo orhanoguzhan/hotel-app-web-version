@@ -1,0 +1,21 @@
+import { Request, Response } from 'express';
+export declare const getFeatures: (req: Request, res: Response) => Promise<void>;
+export declare const getMap: (req: Request, res: Response) => Promise<void>;
+export declare const getServices: (req: Request, res: Response) => Promise<void>;
+export declare const createRequest: (req: Request, res: Response) => Promise<Response<any, Record<string, any>> | undefined>;
+export declare const getRoomRequests: (req: Request, res: Response) => Promise<Response<any, Record<string, any>> | undefined>;
+export declare const updateRequestStatus: (req: Request, res: Response) => Promise<Response<any, Record<string, any>> | undefined>;
+export declare const getGuides: (req: Request, res: Response) => Promise<void>;
+export declare const getGuideById: (req: Request, res: Response) => Promise<Response<any, Record<string, any>> | undefined>;
+export declare const createFeature: (req: Request, res: Response) => Promise<void>;
+export declare const updateFeature: (req: Request, res: Response) => Promise<Response<any, Record<string, any>> | undefined>;
+export declare const deleteFeature: (req: Request, res: Response) => Promise<Response<any, Record<string, any>> | undefined>;
+export declare const createAdminService: (req: Request, res: Response) => Promise<void>;
+export declare const updateAdminService: (req: Request, res: Response) => Promise<Response<any, Record<string, any>> | undefined>;
+export declare const deleteAdminService: (req: Request, res: Response) => Promise<Response<any, Record<string, any>> | undefined>;
+export declare const createGuide: (req: Request, res: Response) => Promise<void>;
+export declare const updateGuide: (req: Request, res: Response) => Promise<Response<any, Record<string, any>> | undefined>;
+export declare const deleteGuide: (req: Request, res: Response) => Promise<Response<any, Record<string, any>> | undefined>;
+export declare const getAllRequests: (req: Request, res: Response) => Promise<void>;
+export declare const deleteRequest: (req: Request, res: Response) => Promise<Response<any, Record<string, any>> | undefined>;
+//# sourceMappingURL=accessibility.d.ts.map

@@ -1,0 +1,20 @@
+import { Request, Response } from 'express';
+export declare const getRestaurants: (req: Request, res: Response) => Promise<void>;
+export declare const getMenu: (req: Request, res: Response) => Promise<void>;
+export declare const getMenuByCategory: (req: Request, res: Response) => Promise<void>;
+export declare const createReservation: (req: Request, res: Response) => Promise<Response<any, Record<string, any>> | undefined>;
+export declare const getReservation: (req: Request, res: Response) => Promise<Response<any, Record<string, any>> | undefined>;
+export declare const getUserReservations: (req: Request, res: Response) => Promise<void>;
+export declare const addMenuItem: (req: Request, res: Response) => Promise<Response<any, Record<string, any>> | undefined>;
+export declare const updateMenuItem: (req: Request, res: Response) => Promise<Response<any, Record<string, any>> | undefined>;
+export declare const deleteMenuItem: (req: Request, res: Response) => Promise<Response<any, Record<string, any>> | undefined>;
+export declare const addRestaurant: (req: Request, res: Response) => Promise<Response<any, Record<string, any>> | undefined>;
+export declare const editRestaurant: (req: Request, res: Response) => Promise<Response<any, Record<string, any>> | undefined>;
+export declare const getAllReservations: (req: Request, res: Response) => Promise<void>;
+export declare const removeRestaurant: (req: Request, res: Response) => Promise<Response<any, Record<string, any>> | undefined>;
+export declare const deleteReservation: (req: Request, res: Response) => Promise<Response<any, Record<string, any>> | undefined>;
+export declare const addCategory: (req: Request, res: Response) => Promise<Response<any, Record<string, any>> | undefined>;
+export declare const editCategory: (req: Request, res: Response) => Promise<Response<any, Record<string, any>> | undefined>;
+export declare const removeCategory: (req: Request, res: Response) => Promise<Response<any, Record<string, any>> | undefined>;
+export declare const getRestaurantAccounting: (req: Request, res: Response) => Promise<void>;
+//# sourceMappingURL=restaurant.d.ts.map
